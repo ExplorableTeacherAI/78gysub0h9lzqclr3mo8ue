@@ -15,15 +15,11 @@ export const reversingDifferentiationBlocks: ReactElement[] = [
     <StackLayout key="layout-reversing-opening" maxWidth="xl">
         <Block id="reversing-opening" padding="sm">
             <EditableParagraph id="para-reversing-opening" blockId="reversing-opening">
-                Almost every app on your phone has an undo button. Draw the wrong
-                line in a sketching app, tap undo, and the line disappears — the
-                app knows how to run its last step backwards. Maths has an undo
-                button too. You can already take{" "}
-                <InlineFormula latex="x^5" /> and differentiate it to get{" "}
-                <InlineFormula latex="5x^4" />. Here you will learn to go the
-                other way: someone hands you <InlineFormula latex="5x^4" /> and
-                you work out what it came from. That backwards move is called
-                integration.
+                Almost every app on your phone has an undo button: draw the
+                wrong line, tap undo, and it disappears. Maths has an undo
+                button too. You already know how to differentiate, and here you
+                will learn to go the other way — starting from the answer and
+                working out what it came from, which is called integration.
             </EditableParagraph>
         </Block>
     </StackLayout>,
