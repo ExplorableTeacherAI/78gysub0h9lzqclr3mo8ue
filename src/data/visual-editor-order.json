@@ -1,4 +1,319 @@
 {
-  "version": 2,
-  "blockIds": []
+  "version": 3,
+  "blockIds": [
+    "reversing-title",
+    "reversing-opening",
+    "reversing-catch",
+    "machine-heading",
+    "machine-setup",
+    "machine-visual",
+    "machine-practice-origin",
+    "machine-practice-check",
+    "family-heading",
+    "family-setup",
+    "family-visual",
+    "family-summary",
+    "family-practice-intruder",
+    "family-practice-meaning",
+    "power-rule-heading",
+    "power-rule-setup",
+    "power-rule-formula",
+    "power-rule-visual",
+    "power-rule-summary",
+    "power-rule-practice-basic",
+    "power-rule-practice-negative",
+    "wrapping-heading",
+    "wrapping-closing",
+    "wrapping-next"
+  ],
+  "rows": [
+    {
+      "id": "layout-reversing-title",
+      "type": "stack",
+      "columns": [
+        [
+          "reversing-title"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-reversing-opening",
+      "type": "stack",
+      "columns": [
+        [
+          "reversing-opening"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-reversing-catch",
+      "type": "stack",
+      "columns": [
+        [
+          "reversing-catch"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-machine-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "machine-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-machine-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "machine-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-machine-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "machine-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-machine-practice-origin",
+      "type": "stack",
+      "columns": [
+        [
+          "machine-practice-origin"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-machine-practice-check",
+      "type": "stack",
+      "columns": [
+        [
+          "machine-practice-check"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "family-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "family-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "family-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "family-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-practice-intruder",
+      "type": "stack",
+      "columns": [
+        [
+          "family-practice-intruder"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-family-practice-meaning",
+      "type": "stack",
+      "columns": [
+        [
+          "family-practice-meaning"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-formula",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-formula"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-summary",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-summary"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-practice-basic",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-practice-basic"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-power-rule-practice-negative",
+      "type": "stack",
+      "columns": [
+        [
+          "power-rule-practice-negative"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-wrapping-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "wrapping-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-wrapping-closing",
+      "type": "stack",
+      "columns": [
+        [
+          "wrapping-closing"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-wrapping-next",
+      "type": "stack",
+      "columns": [
+        [
+          "wrapping-next"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    }
+  ]
 }

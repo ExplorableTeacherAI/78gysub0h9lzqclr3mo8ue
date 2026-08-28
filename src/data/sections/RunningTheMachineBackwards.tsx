@@ -32,16 +32,6 @@ export const runningMachineBackwardsBlocks: ReactElement[] = [
         </Block>
     </StackLayout>,
 
-    <StackLayout key="layout-machine-summary" maxWidth="xl">
-        <Block id="machine-summary" padding="sm">
-            <EditableParagraph id="para-machine-summary" blockId="machine-summary">
-                Each row holds one link that serves both arrows. Going forwards
-                the power drops by one and multiplies out the front, so going
-                backwards those two steps are undone in the opposite order.
-            </EditableParagraph>
-        </Block>
-    </StackLayout>,
-
     <StackLayout key="layout-machine-practice-origin" maxWidth="xl">
         <Block id="machine-practice-origin" padding="sm">
             <PracticeQuestion
